@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Logcat Viewer - elitemods.org</string>
+    <string name="notification_channel_name">Logcat stream</string>
+    <string name="notification_channel_description">Shows the live logcat stream status</string>
+    <string name="notification_stop">Stop</string>
+</resources>
