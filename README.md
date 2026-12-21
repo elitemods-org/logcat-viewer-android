@@ -6,7 +6,7 @@ Kotlin + Jetpack Compose, Android 8.0+. No ads, no tracking, no network access.
 <img src="docs/screenshot.png" width="320" alt="Main screen"> <img src="docs/crash-inspector.png" width="320" alt="Crash inspector">
 
 Made by [EliteMods](https://elitemods.org). Step-by-step guide:
-[How to read Android logcat without root](https://elitemods.org/) <!-- TODO: replace with the tutorial thread URL -->.
+[How to read Android logcat without root](https://elitemods.org/threads/how-to-read-android-logcat-without-root.73/)
 
 ## Features
 
